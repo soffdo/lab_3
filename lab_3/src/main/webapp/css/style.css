@@ -1,0 +1,259 @@
+/* Общие стили для всей страницы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f0f0f0;
+    width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Шапка сайта (header) */
+header {
+    height: 150px;
+    background: #ccccff;
+    border-radius: 5px 5px 0px 0px;
+    position: relative;
+}
+
+#top-image {
+    height: 130px;
+    width: 130px;
+    top: 10px;
+    background: #6699ff;
+    position: absolute;
+    left: 5%;
+    border-radius: 5px;
+    object-fit: cover; /* Чтобы логотип красиво вписывался */
+}
+
+#user-panel {
+    position: absolute;
+    top: 20px;
+    right: 5%;
+    padding: 15px 30px;
+    background: #9999ff;
+    border-radius: 5px;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#user-panel h1 {
+    font-size: 24px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Подвал сайта (footer) */
+footer {
+    height: 60px;
+    background: #6184aa;
+    border-radius: 0px 0px 5px 5px;
+    clear: both;
+    margin-top: 20px;
+}
+
+footer div {
+    padding-top: 20px;
+    font-weight: bold;
+    padding-left: 20px;
+    color: white;
+    text-align: center;
+}
+
+footer span {
+    margin-right: 15px;
+}
+
+/* Основной контейнер */
+#main {
+    margin-top: 3px;
+    min-height: 500px;
+    background: #e6e6fa;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+/* Навигационное меню на главной */
+#main nav ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+#main nav ul li {
+    margin: 10px 0;
+}
+
+#main nav ul li a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #76a5fc;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    width: 200px;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+#main nav ul li a:hover {
+    background: #4a7ac7;
+}
+
+/* Левая панель с таблицей */
+.leftAside {
+    float: left;
+    position: relative;
+    width: 650px;
+    background: #ccccff;
+    border-radius: 5px;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.leftAside h3 {
+    margin: 0;
+    margin-left: 2%;
+    margin-top: 2%;
+    width: 96%;
+    padding: 10px 0;
+    border-radius: 5px 5px 0 0;
+    background: #76a5fc;
+    text-align: center;
+    color: white;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.3);
+}
+
+.leftAside table {
+    margin: 10px auto;
+    width: 96%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.leftAside table th {
+    background-color: #3f87a6;
+    color: white;
+    padding: 10px 5px;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid #2d6a8f;
+}
+
+.leftAside table td {
+    padding: 8px 5px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.leftAside table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.leftAside table tr:hover {
+    background-color: #e0e0ff;
+}
+
+/* Правая панель с формой */
+#main article {
+    margin-left: 680px;
+    margin-bottom: 20px;
+    background: #88aabb;
+    border: 1px solid #40658d;
+    border-radius: 5px;
+}
+
+#main article h3 {
+    margin: 0;
+    margin-left: 2%;
+    margin-top: 2%;
+    width: 96%;
+    padding: 8px 0;
+    border-radius: 5px 5px 0 0;
+    background: #76a5fc;
+    text-align: left;
+    padding-left: 15px;
+    color: white;
+}
+
+#main article .text-article {
+    padding: 15px;
+    font-size: 15px;
+    background: #cce6fc;
+}
+
+#main article .text-article form p {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+#main article .text-article label {
+    display: inline-block;
+    width: 140px;
+    font-weight: bold;
+    color: #333;
+}
+
+#main article .text-article input[type="text"],
+#main article .text-article input[type="number"],
+#main article .text-article select {
+    width: 250px;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+#main article .text-article button {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 145px;
+    transition: background 0.3s;
+}
+
+#main article .text-article button:hover {
+    background: #45a049;
+}
+
+/* Адаптация для страницы товаров/производителей */
+#main section {
+    margin-bottom: 20px;
+}
+
+/* Для случая, если таблица слишком широкая */
+.leftAside table {
+    font-size: 14px;
+}
+
+.leftAside table th,
+.leftAside table td {
+    padding: 8px 5px;
+}
+
+/* Заголовок страницы */
+h2 {
+    color: #2d6a8f;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #76a5fc;
+    padding-bottom: 5px;
+}
+
+/* Стили для главной страницы */
+#main > h2 {
+    margin-left: 10px;
+}
